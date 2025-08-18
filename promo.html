@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beaution Salon - Promo Video</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .promo-hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 350px;
+            background: linear-gradient(120deg, #ffe4e1 0%, #ffb6c1 100%);
+            border-radius: 30px;
+            box-shadow: 0 4px 32px #e7548033;
+            margin: 2rem auto 2.5rem auto;
+            max-width: 950px;
+            padding: 2rem 1rem 2.5rem 1rem;
+        }
+        .promo-hero h1 {
+            color: #e75480;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .promo-hero p {
+            color: #444;
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .promo-video {
+            width: 100%;
+            max-width: 650px;
+            border-radius: 18px;
+            box-shadow: 0 2px 16px #e7548033;
+            margin-bottom: 0;
+        }
+        .services-list {
+            margin-bottom: 2.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            width: 100%;
+            max-width: 900px;
+        }
+        .service-card {
+            background: #fff8f6;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px #e7548033;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        .service-card img {
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+            width: 100%;
+        }
+        .video-block {
+            width: 100%;
+            max-width: 650px;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 2px 16px #e7548033;
+            margin: 2.5rem auto 0 auto;
+            padding: 1.5rem 1rem 1.2rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .video-block h2 {
+            color: #e75480;
+            font-size: 1.4rem;
+            margin-bottom: 0.7rem;
+            text-align: center;
+        }
+        .video-block p {
+            color: #555;
+            font-size: 1.05rem;
+            margin-bottom: 1.2rem;
+            text-align: center;
+        }
+        .back-btn {
+            background: #e75480;
+            color: #fff;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px #e7548033;
+            transition: background 0.3s, transform 0.2s;
+            text-decoration: none;
+            margin-top: 2.5rem;
+        }
+        .back-btn:hover {
+            background: #d43f6e;
+            transform: translateY(-3px) scale(1.05);
+        }
+        @media (max-width: 700px) {
+            .promo-hero {
+                padding: 1rem 0.2rem 1.5rem 0.2rem;
+            }
+            .promo-hero h1 {
+                font-size: 1.5rem;
+            }
+            .promo-video {
+                height: 220px;
+            }
+            .services-list {
+                padding: 0 0.2rem;
+            }
+            .video-block {
+                max-width: 100%;
+                padding: 1rem 0.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Beaution</div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="promo.html" class="active">Promo</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+    <main>
+        <!-- HERO SECTION WITH FIRST VIDEO -->
+        <section class="promo-hero fade-in">
+            <h1>Discover Your True Beauty at Beaution Salon</h1>
+            <p>
+                Watch our featured beauty transformation and get inspired for your next look!<br>
+                Book your appointment today and shine like never before!
+            </p>
+            <iframe class="promo-video" width="100%" height="340" src="https://www.youtube.com/embed/U6yvT288bY8?autoplay=1&mute=1"
+                title="Face Beauty Ad" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </section>
+        <!-- CARDS SECTION -->
+        <section class="promo-section fade-in" style="margin-top:0;">
+            <div class="services-list">
+                <!-- Facial Card -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Facial">
+                    <h3>Facial Glow</h3>
+                    <p>Deep cleansing, glow facials & skin rejuvenation for a radiant look.</p>
+                </div>
+                <!-- Hair Card -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Hair Styling">
+                    <h3>Hair Styling</h3>
+                    <p>Modern haircuts, silky styling & celebrity-inspired hair care.</p>
+                </div>
+                <!-- Bridal Card -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=400&q=80" alt="Bridal">
+                    <h3>Bridal Beauty</h3>
+                    <p>Stunning bridal makeup, hair, and mehndi for your big day.</p>
+                </div>
+                <!-- Foot Care Card -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Foot Care">
+                    <h3>Foot Care</h3>
+                    <p>Pampering pedicures, foot spa & relaxation for beautiful feet.</p>
+                </div>
+                <!-- Luxury Foot Spa Card (NEW) -->
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=400&q=80" alt="Luxury Foot Spa">
+                    <h3>Luxury Foot Spa</h3>
+                    <p>Experience ultimate relaxation with our luxurious foot spa and gentle care for your feet.</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?auto=format&fit=crop&w=400&q=80" alt="Luxury Foot Spa">
+                    <h3>Luxury Foot Spa</h3>
+                    <p>Experience ultimate relaxation with our luxurious foot spa and gentle care for your feet.</p>
+                </div>
+            </div>
+            <!-- SECOND VIDEO BLOCK (HAIR) -->
+            <div class="video-block">
+                <h2>Hair Perfection & Celebrity Style</h2>
+                <p>
+                    Get silky, shiny, and healthy hair with our professional hair care and styling services.<br>
+                    Inspired by celebrity looks, our stylists give you the confidence to stand out!
+                </p>
+                <iframe class="promo-video" width="100%" height="340" src="https://www.youtube.com/embed/vSKVbp1jepc?autoplay=0&mute=1"
+                    title="Hair Beauty Ad" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <a href="index.html" class="back-btn">Back to Home</a>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3>Beaution Salon</h3>
+                <p>123 Beauty Street, Glam City</p>
+                <p>Phone: 0123-456789</p>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Beaution Salon. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

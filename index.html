@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beaution Salon</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <script src="script.js" defer> </script>
+</head>
+<body>
+    <div class="flower-bg"></div>
+    <header>
+        <nav>
+            <div class="logo">Beaution</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="promo.html">Promo</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        </nav>
+        <div class="hero" id="home">
+            <h1>Welcome to Beaution Salon</h1>
+            <p>Glow Like Never Before</p>
+            <button onclick="scrollToSection('services')">Our Services</button>
+        </div>
+    </header>
+    <main>
+        <section id="services" class="fade-in">
+            <h2>Our Services</h2>
+            <div class="services-list">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Facial">
+                    <h3>Facial</h3>
+                    <p>Relaxing and rejuvenating facials for glowing skin.</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Hair Styling">
+                    <h3>Hair Styling</h3>
+                    <p>Trendy haircuts and styles by expert stylists.</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Makeup">
+                    <h3>Makeup</h3>
+                    <p>Professional makeup for every occasion.</p>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="fade-in">
+            <h2>About Us</h2>
+            <p>Beaution Salon is dedicated to making you look and feel your best. Our experienced team uses the latest techniques and products to ensure you leave with a smile.</p>
+        </section>
+        <section id="contact" class="fade-in">
+            <h2>Contact Us</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3>Beaution Salon</h3>
+                <p>123 Beauty Street, Glam City</p>
+                <p>Phone: 0123-456789</p>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Beaution Salon. All rights reserved.</p>
+    </footer>
+    <script>
+document.addEventListener("DOMContentLoaded", function() {
+    const flowerBg = document.querySelector('.flower-bg');
+    const flowerCount = 18;
+    for(let i=0; i<flowerCount; i++) {
+        const flower = document.createElement('div');
+        flower.className = 'flower';
+        flower.style.left = Math.random() * 100 + 'vw';
+        flower.style.animationDelay = (Math.random() * 7) + 's';
+        flower.style.animationDuration = (5 + Math.random() * 4) + 's';
+        flowerBg.appendChild(flower);
+    }
+});
+</script>
+</body>
+</html>
